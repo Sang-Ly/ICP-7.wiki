@@ -18,6 +18,9 @@ Node Red Flow
 <a href="http://tinypic.com?ref=2qbsysg" target="_blank"><img src="http://i64.tinypic.com/2qbsysg.png" border="0" alt="Image and video hosting by TinyPic"></a>
 We used this circuit diagram to connect our LED lights. Using this diagram we were able to connect the LED lights with the power sources and the Arduino. From there we are able to transmit light signal from our Node Red inside of Raspberry Pie to the LED lights.
 
+<a href="http://tinypic.com?ref=2yxgao7" target="_blank"><img src="http://i67.tinypic.com/2yxgao7.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+This is our output to Twitter when we send a message to our Twitter. The message was to test if our Python code was working properly. 
+
 ### Parameter 
 For this in class project (ICP 7) we had to config Raspberry Pie and install all the component of Node Red, Node JS, Node Red Dashboard, Node Red Arduino, Python, and many more. We had to include all of these so that we can access the all the component for our Traffic Light simulation. We config Raspberry Pie so that we are able to access another computer without using our own. We integrated Node Red into Raspberry Pie so that we can allow the Node Red flow and diagram. We installed Python which allow us to send messages to our Twitter account without using Node Red Twitter flow.
 
