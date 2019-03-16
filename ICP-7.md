@@ -10,6 +10,8 @@ The approach that we used to complete this in class project (ICP 7) were to use 
 
 ### Workflow
 The workflow for our in class project (ICP 7) we started with assembling the led lights with the power board. From there we connected the Arduino to the led lights and power board. This allow us to send our code from Arduino to the led lights and tell it how to function. After enabling the Traffic Lights we transfer onto using Node Red to simulate the blinking of the led lights. Once we had a working model we transfer our method to access and use Raspberry Pie instead of our computer. After the Raspberry Pie setup take place, we access Node Red via Raspberry Pie and ran the flow to make sure it work correctly before we moved onto the next task. After the Traffic Lights blinking correctly we then created a message and send it to Twitter using Python in Raspberry Pie.
+Node Red Flow
+<a href="http://tinypic.com?ref=20jmgkj" target="_blank"><img src="http://i65.tinypic.com/20jmgkj.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Circuit Diagram 
 
