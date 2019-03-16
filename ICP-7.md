@@ -1,9 +1,11 @@
 ### Video 
 https://www.youtube.com/watch?v=J833SwhMNb8&feature=youtu.be
 
-### Source Code Node Red, Arduino, Python
+### Source Code Node Red
 https://github.com/Sang-Ly/ICP-7/blob/master/ICP%207%20-%20Flow
+### Arduino
 https://github.com/Sang-Ly/ICP-7/blob/master/ICP%207%20-%20Arduino
+### Python
 https://github.com/Sang-Ly/ICP-7/blob/master/ICP%207%20-%20Python
 
 ### Introduction
